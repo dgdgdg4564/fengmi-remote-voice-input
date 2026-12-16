@@ -1,0 +1,37 @@
+GitHub
+GitLab
+Vosk
+SenseVoice
+Python
+Godot
+Blender
+SolidWorks
+Windows
+WeType
+WeChat
+VS Code
+API
+ffmpeg
+USBPcap
+Bluetooth
+WiFi
+Android
+Linux
+Docker
+Steam
+NVIDIA
+Intel
+AMD
+Chrome
+Markdown
+JSON
+Claude
+ChatGPT
+OpenAI
+DeepSeek
+Doubao
+fok=Vosk
+fer=Blender
+gitthub=GitHub
+kt up=GitHub
+sense voiceice=SenseVoice

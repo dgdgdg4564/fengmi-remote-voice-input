@@ -1,0 +1,6 @@
+tencent_secret.json
+*.log
+*.pcap
+__pycache__/
+*.pyc
+asr/
